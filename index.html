@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bris for Apple TV · January 2027</title>
+<meta name="description" content="Bring gently moving landscapes and nature sounds to your Apple TV with bris. Coming January 2027.">
+<link rel="icon" href="assets/leaf.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<section class="hero">
+<header>
+<a href="index.html"><img src="assets/bris.svg" alt="bris"></a>
+<nav><a href="about/index.html">About</a><a href="privacy/index.html">Privacy</a></nav>
+</header>
+<div class="intro">
+<div class="date">Coming January 2027</div>
+<h1>A moment<br>of <em>calm.</em></h1>
+<p>bris brings gently moving landscapes and the sounds of nature to your Apple TV.</p>
+</div>
+<div class="bar">
+<a href="#features"><span>↓</span> Explore bris</a>
+<audio loop preload="none" src="assets/wind.wav"></audio>
+<button hidden aria-pressed="false">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg>
+<span>Hear the wind</span></button>
+</div>
+</section>
+<section id="features" aria-label="Features">
+<div>
+<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="22" cy="8" r="4"/><path d="M2 24 12 9l10 15H2Zm17-5 5-6 7 11h-9"/></svg>
+<h2>Living landscapes</h2>
+<p>Watch mist drift through the forest as the light slowly changes. Stay with one scene or let them shuffle.</p>
+</div>
+<div>
+<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13h16a5 5 0 1 0-5-5M2 18h24a4 4 0 1 0-4-4M2 23h12a3 3 0 1 1-3 3"/></svg>
+<h2>Your sound mix</h2>
+<p>Turn up the waves and let the wind fade to a whisper. Adjust each sound independently.</p>
+</div>
+<div>
+<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 24V7l15-3v17M12 12l15-3"/><ellipse cx="8" cy="24" rx="4" ry="3.5"/><ellipse cx="23" cy="21" rx="4" ry="3.5"/></svg>
+<h2>Apple Music</h2>
+<p>Native Apple Music integration lets you play your playlists alongside nature sounds. This optional feature requires an Apple Music subscription.</p>
+</div>
+<div>
+<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M14 3a13 13 0 1 0 15 16A13 13 0 0 1 14 3ZM24 3v8m-4-4h8"/></svg>
+<h2>Sleep timer</h2>
+<p>Set a timer for 30, 60 or 90 minutes. In the final minute, the sound fades and the screen goes dark.</p>
+</div>
+</section>
+</main>
+<footer>© 2026 bris <a href="mailto:bris.support@emedeiros.me">Contact</a></footer>
+<script>
+const sound = document.querySelector('audio')
+const button = document.querySelector('button')
+button.hidden = false
+button.onclick = async () => {
+  if (!sound.paused) return sound.pause()
+  try { await sound.play() }
+  catch { button.querySelector('span').textContent = 'Try again' }
+}
+function update() {
+  button.setAttribute('aria-pressed', String(!sound.paused))
+  button.querySelector('span').textContent = sound.paused ? 'Hear the wind' : 'Pause sound'
+}
+sound.onplaying = sound.onpause = update
+</script>
+</body>
+</html>
