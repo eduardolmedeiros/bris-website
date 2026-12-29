@@ -3,51 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#563b8c">
 <title>Privacy Policy · bris</title>
 <meta name="description" content="bris has no accounts, advertising, analytics or tracking. Read the full privacy policy.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Privacy Policy · bris">
 <meta property="og:description" content="bris has no accounts, advertising, analytics or tracking. Read the full privacy policy.">
 <meta property="og:url" content="https://bris.emedeiros.me/privacy/">
-<meta property="og:image" content="https://bris.emedeiros.me/assets/forest.jpg">
+<meta property="og:image" content="https://bris.emedeiros.me/assets/screens/library.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../assets/leaf.svg">
-<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../assets/bris-mark.svg" type="image/svg+xml">
+<script>/* Apply the theme before the first paint: a saved choice, else the system setting. */try{const t=localStorage.getItem("bris-theme");document.documentElement.dataset.theme=t==="light"||t==="dark"?t:matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}catch(e){}</script>
+<link rel="stylesheet" href="../style.css?v=20261229">
+<script src="../locales.js?v=20261229" defer></script>
+<script src="../app.js?v=20261229" defer></script>
 </head>
-<body>
-<header>
-<a href="../index.html"><img src="../assets/bris.svg" alt="bris"></a>
-<nav><a href="../about/index.html">About</a><a href="../support/index.html">Support</a><a href="../privacy/index.html" aria-current="page">Privacy</a></nav>
-</header>
-<main>
-<article>
-<h1>Privacy Policy</h1>
-<p>Effective 29 December 2026</p>
-<p>bris has no accounts, advertising, analytics or tracking. The app sends no personal information to the developer.</p>
-<h2>What stays on your Apple TV</h2>
-<p>bris remembers your preferences, including recent scenes, weather, sound levels, clock, calendar, shuffle and menu style. They are stored on your Apple TV, are never sent to the developer, and are removed when you delete the app.</p>
-<h2>Scenes and sounds</h2>
-<p>Every scene and sound is included in the app. Playing them needs no internet connection.</p>
-<h2>Apple Music (optional)</h2>
-<p>If you connect Apple Music, bris asks for your permission first. It then uses Apple's MusicKit to show your playlists, search for playlists that suit a scene, and play what you choose. These requests go to Apple, which handles them under its own <a href="https://www.apple.com/legal/privacy/">privacy policy</a>. bris does not send your music library or listening history to the developer. You can withdraw permission at any time in Settings on your Apple TV.</p>
-<h2>Purchases</h2>
-<p>The Full Gallery is bought through Apple. bris checks on your Apple TV whether it is unlocked. Apple handles the payment under its own <a href="https://www.apple.com/legal/privacy/">privacy policy</a>, and the developer only receives sales reports that do not identify you.</p>
-<h2>TestFlight and diagnostics</h2>
-<p>If you use a TestFlight build, or have chosen to share analytics with app developers, Apple may share crash reports, usage information and the feedback you send with the developer, to improve the app.</p>
-<h2>Children</h2>
-<p>bris does not knowingly collect personal information from anyone, including children.</p>
-<h2>Your rights</h2>
-<p>Because the developer holds no data about you from the app, there is normally nothing to access, correct or delete. If you write for support, your message is used only to answer you, and you can ask for it to be deleted.</p>
-<h2>This website</h2>
-<p>This site sets no cookies of its own and uses no analytics tools. GitHub Pages hosts the site. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for details on how GitHub handles visitor data.</p>
-<p data-i18n="formWebsitePrivacy">The support page uses Cloudflare Turnstile for abuse prevention, which processes technical information such as IP addresses and browser signals. When you submit the support form, Cloudflare processes your name, email, category, platform, message and any image you attach, and delivers them to our email provider. We use this information to respond to your request. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
-<h2>Changes and contact</h2>
-<p>If this policy changes, the updated version and its effective date will appear on this page.</p>
-<p>Eduardo Luis de Medeiros, Netherlands</p>
-<p><a href="../support/#contact-form">Contact Support</a></p>
+<body class="page" data-page="privacy">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="bris home" data-i18n-aria="homeLabel"><img src="../assets/bris-color.svg" alt="bris" width="760" height="250"></a>
+<nav class="nav glass" aria-label="Main navigation" data-i18n-aria="navLabel">
+<div class="nav-links"><a href="../#scenes" data-i18n="navScenes">Scenes</a><a href="../#features" data-i18n="navFeatures">Features</a><a href="../about/" data-i18n="about">About</a><a href="../support/" data-i18n="support">Support</a><a href="../privacy/" aria-current="page" data-i18n="privacy">Privacy</a></div>
+<label class="language-switch"><span class="visually-hidden" data-i18n="languageLabel">Choose language</span><select id="language-picker" aria-label="Choose language" data-i18n-aria="languageLabel" disabled><option value="en" lang="en">English</option><option value="pt-BR" lang="pt-BR">Português (Brasil)</option><option value="es" lang="es">Español</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="nl" lang="nl">Nederlands</option></select></label><button class="theme-toggle" type="button" aria-label="Switch to dark mode" hidden><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</nav>
+</div></header>
+<main id="main" class="document wrap">
+<p class="eyebrow" data-i18n="privacy">Privacy</p>
+<h1 data-i18n="privacyTitle">Privacy Policy</h1>
+<p class="updated" data-i18n="effective">Effective 29 December 2026</p>
+<p class="intro" data-i18n="pIntro">bris has no accounts, advertising, analytics or tracking. The app sends no personal information to the developer.</p>
+<h2 data-i18n="pStaysTitle">What stays on your Apple TV</h2>
+<p data-i18n="pStays">bris remembers your preferences, including recent scenes, weather, sound levels, clock, calendar, shuffle and menu style. They are stored on your Apple TV, are never sent to the developer, and are removed when you delete the app.</p>
+<h2 data-i18n="pScenesTitle">Scenes and sounds</h2>
+<p data-i18n="pScenes">Every scene and sound is included in the app. Playing them needs no internet connection.</p>
+<h2 data-i18n="pMusicTitle">Apple Music (optional)</h2>
+<p data-i18n="pMusic">If you connect Apple Music, bris asks for your permission first. It then uses Apple's MusicKit to show your playlists, search for playlists that suit a scene, and play what you choose. These requests go to Apple, which handles them under its own privacy policy. bris does not send your music library or listening history to the developer. You can withdraw permission at any time in Settings on your Apple TV.</p>
+<p><a href="https://www.apple.com/legal/privacy/" data-i18n="applePrivacy">Apple Privacy Policy ↗</a></p>
+<h2 data-i18n="pPurchasesTitle">Purchases</h2>
+<p data-i18n="pPurchases">The Full Gallery is bought through Apple. bris checks on your Apple TV whether it is unlocked. Apple handles the payment under its own privacy policy, and the developer only receives sales reports that do not identify you.</p>
+<h2 data-i18n="pTestTitle">TestFlight and diagnostics</h2>
+<p data-i18n="pTest">If you use a TestFlight build, or have chosen to share analytics with app developers, Apple may share crash reports, usage information and the feedback you send with the developer, to improve the app.</p>
+<h2 data-i18n="pChildrenTitle">Children</h2>
+<p data-i18n="pChildren">bris does not knowingly collect personal information from anyone, including children.</p>
+<h2 data-i18n="pRightsTitle">Your rights</h2>
+<p data-i18n="pRights">Because the developer holds no data about you from the app, there is normally nothing to access, correct or delete. If you write for support, your message is used only to answer you, and you can ask for it to be deleted.</p>
+<h2 data-i18n="pSiteTitle">This website</h2>
+<p data-i18n="pSite">This site sets no cookies of its own and uses no analytics tools. GitHub Pages hosts the site and may process technical information, such as IP addresses, to serve and protect it.</p>
+<p data-i18n="pTheme">If you choose light or dark mode with the button in the menu, your browser stores that choice on your device so the site remembers it. It is never sent to us, and you can remove it by clearing this site’s data in your browser.</p>
+<p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" data-i18n="githubPrivacy">GitHub Privacy Statement ↗</a></p>
+<p data-i18n="formWebsitePrivacy">The support page uses Cloudflare Turnstile for abuse prevention, which processes technical information such as IP addresses and browser signals. When you submit the support form, Cloudflare processes your name, email, category, platform, message and any image you attach, and delivers them to our email provider. We use this information to respond to your request.</p>
+<p><a href="https://www.cloudflare.com/privacypolicy/" data-i18n="cloudflarePrivacy">Cloudflare Privacy Policy ↗</a></p>
+<h2 data-i18n="pChangesTitle">Changes and contact</h2>
+<p data-i18n="pChanges">If this policy changes, the updated version and its effective date will appear on this page.</p>
+<p data-i18n="pController">Eduardo Luis de Medeiros, Netherlands</p>
+<p><a href="../support/#contact-form" data-i18n="contactSupport">Contact Support</a></p>
 <p><a href="mailto:bris.support@emedeiros.me">bris.support@emedeiros.me</a></p>
-</article>
 </main>
-<footer>© 2026 bris <a href="../support/index.html">Support</a></footer>
+<footer class="site-footer"><div class="wrap">
+<a href="../" aria-label="bris home" data-i18n-aria="homeLabel"><img src="../assets/bris.svg" alt="bris" width="760" height="250"></a>
+<nav aria-label="Footer" data-i18n-aria="footerLabel"><a href="../about/" data-i18n="about">About</a><a href="../support/" data-i18n="support">Support</a><a href="../privacy/" data-i18n="privacy">Privacy</a></nav>
+<small><span>© 2026 Eduardo Luis de Medeiros.</span> <span data-i18n="trademark">Apple, Apple TV and Apple Music are trademarks of Apple Inc., registered in the U.S. and other countries.</span></small>
+</div></footer>
 </body>
 </html>

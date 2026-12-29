@@ -3,34 +3,74 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#563b8c">
 <title>About bris · bris</title>
-<meta name="description" content="Meet bris, the Apple TV app that brings gently moving landscapes and nature sounds into your home.">
+<meta name="description" content="Meet bris, the Apple TV app that brings gently moving scenes and calm sounds into your home.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="About bris">
-<meta property="og:description" content="Meet bris, the Apple TV app that brings gently moving landscapes and nature sounds into your home.">
+<meta property="og:title" content="About bris · bris">
+<meta property="og:description" content="Meet bris, the Apple TV app that brings gently moving scenes and calm sounds into your home.">
 <meta property="og:url" content="https://bris.emedeiros.me/about/">
-<meta property="og:image" content="https://bris.emedeiros.me/assets/forest.jpg">
+<meta property="og:image" content="https://bris.emedeiros.me/assets/screens/library.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../assets/leaf.svg">
-<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../assets/bris-mark.svg" type="image/svg+xml">
+<script>/* Apply the theme before the first paint: a saved choice, else the system setting. */try{const t=localStorage.getItem("bris-theme");document.documentElement.dataset.theme=t==="light"||t==="dark"?t:matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}catch(e){}</script>
+<link rel="stylesheet" href="../style.css?v=20261229">
+<script src="../locales.js?v=20261229" defer></script>
+<script src="../app.js?v=20261229" defer></script>
 </head>
-<body>
-<header>
-<a href="../index.html"><img src="../assets/bris.svg" alt="bris"></a>
-<nav><a href="../about/index.html" aria-current="page">About</a><a href="../support/index.html">Support</a><a href="../privacy/index.html">Privacy</a></nav>
-</header>
-<main>
-<article>
-<h1>About bris</h1>
-<p>bris turns your Apple TV into a window onto a quieter world.</p>
-<p>As you read, cook or catch up with friends, a breeze stirs the trees and sunlight shifts on the water. That gentle breeze is where bris gets its name. In Scandinavian languages, “bris” means “breeze.”</p>
-<h2>On your Apple TV</h2>
-<p>bris is coming in January 2027 to Apple TV with tvOS 18 or later. All included scenes and sounds work offline, with no account required.</p>
-<h2>Credits and contact</h2>
-<p>Eduardo Luis de Medeiros develops bris in the Netherlands. The forest photograph on the home page is by <a href="https://www.pexels.com/photo/1102912/">Johannes Plenio</a>.</p>
-<p><a href="../support/#contact-form">Contact Support</a></p>
-</article>
+<body class="page" data-page="about">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="bris home" data-i18n-aria="homeLabel"><img src="../assets/bris-color.svg" alt="bris" width="760" height="250"></a>
+<nav class="nav glass" aria-label="Main navigation" data-i18n-aria="navLabel">
+<div class="nav-links"><a href="../#scenes" data-i18n="navScenes">Scenes</a><a href="../#features" data-i18n="navFeatures">Features</a><a href="../about/" aria-current="page" data-i18n="about">About</a><a href="../support/" data-i18n="support">Support</a><a href="../privacy/" data-i18n="privacy">Privacy</a></div>
+<label class="language-switch"><span class="visually-hidden" data-i18n="languageLabel">Choose language</span><select id="language-picker" aria-label="Choose language" data-i18n-aria="languageLabel" disabled><option value="en" lang="en">English</option><option value="pt-BR" lang="pt-BR">Português (Brasil)</option><option value="es" lang="es">Español</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="nl" lang="nl">Nederlands</option></select></label><button class="theme-toggle" type="button" aria-label="Switch to dark mode" hidden><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</nav>
+</div></header>
+<main id="main" class="document wrap">
+<p class="eyebrow" data-i18n="about">About</p>
+<h1 data-i18n="aboutTitle">About bris</h1>
+<p class="intro" data-i18n="aboutIntro">bris turns your Apple TV into a window onto a quieter world.</p>
+<p data-i18n="aboutName">As you read, cook or catch up with friends, a breeze stirs the trees and sunlight shifts on the water. That gentle breeze is where bris gets its name: in Scandinavian languages, “bris” means “breeze.”</p>
+<h2 data-i18n="aboutTvTitle">On your Apple TV</h2>
+<p data-i18n="aboutTv">bris is coming in January 2027 to Apple TV with tvOS 18 or later. All included scenes and sounds work offline, with no account required.</p>
+<h2 data-i18n="creditsTitle">Credits and contact</h2>
+<p data-i18n="credits">Eduardo Luis de Medeiros develops bris in the Netherlands. Each scene includes its credit: the photographs come from photographers on Pexels, and the illustrations were created with the help of AI.</p>
+<h2 id="credits" data-i18n="photoCreditsTitle">Photo credits</h2>
+<p data-i18n="photoCreditsIntro">The photographs in bris come from these photographers on Pexels. Thank you for sharing your work.</p>
+<ul class="credits">
+<li><span data-i18n="scene_glacierLake">Glacier Lake</span><span><a href="https://www.pexels.com/@imagenesclau/">Claudia Solano</a> · <a href="https://www.pexels.com/photo/39420127/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_northernLights">Northern Lights</span><span><a href="https://www.pexels.com/@therato/">stein egil liland</a> · <a href="https://www.pexels.com/photo/1933320/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_tulipField">Tulip Field</span><span><a href="https://www.pexels.com/@malena-talauer-2153095998/">Malena Talauer</a> · <a href="https://www.pexels.com/photo/40694148/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_mistyForest">Misty Forest</span><span><a href="https://www.pexels.com/@jplenio/">Johannes Plenio</a> · <a href="https://www.pexels.com/photo/1102912/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_lagoonDusk">Lagoon at Dusk</span><span><a href="https://www.pexels.com/@pixabay/">Pixabay</a> · <a href="https://www.pexels.com/photo/33545/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_wheatStorm">Before the Storm</span><span><a href="https://www.pexels.com/@pexels-user-2163068259/">Pexels User</a> · <a href="https://www.pexels.com/photo/38672000/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_canalHouses">Canal Houses</span><span><a href="https://www.pexels.com/@solomonikvik/">Виктор Соломоник</a> · <a href="https://www.pexels.com/photo/16086597/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_blossomPagoda">Cherry Blossoms</span><span><a href="https://www.pexels.com/@nguyen-khac-tien-252426281/">Nguyen Khac Tien</a> · <a href="https://www.pexels.com/photo/12544861/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_penguinDive">Weightless</span><span><a href="https://www.pexels.com/@arpan-bhatia-3130906/">Arpan Bhatia</a> · <a href="https://www.pexels.com/photo/33373887/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_penguinShore">Penguin Beach</span><span><a href="https://www.pexels.com/@bandoftravellers/">Band of Travellers</a> · <a href="https://www.pexels.com/photo/6843095/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_penguinMarch">Antarctic Shore</span><span><a href="https://www.pexels.com/@nancy-leach-308846/">Nancy Leach</a> · <a href="https://www.pexels.com/photo/4730110/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_polarDream">Polar Dream</span><span><a href="https://www.pexels.com/@raulling/">Raul Ling</a> · <a href="https://www.pexels.com/photo/33501057/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_snowyOwl">Snowy Owl</span><span><a href="https://www.pexels.com/@skyler-ewing-266953/">Skyler Ewing</a> · <a href="https://www.pexels.com/photo/5748428/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_acaciaSunset">Acacia Sunset</span><span><a href="https://www.pexels.com/@sam-kim1/">Sam Kim</a> · <a href="https://www.pexels.com/photo/11811982/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_elephantWalk">Elephant Walk</span><span><a href="https://www.pexels.com/@roger-brown-3435524/">Roger Brown</a> · <a href="https://www.pexels.com/photo/5125391/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_giraffeSky">Giraffe Sky</span><span><a href="https://www.pexels.com/@marri-shyam-366418/">Marri Shyam</a> · <a href="https://www.pexels.com/photo/31399694/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_treetopNest">Treetop Nest</span><span><a href="https://www.pexels.com/@ahmed-galal-225424125/">Ahmed Galal</a> · <a href="https://www.pexels.com/photo/12004886/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_lionRest">Golden Mane</span><span><a href="https://www.pexels.com/@regan-dsouza-1315522347/">Regan Dsouza</a> · <a href="https://www.pexels.com/photo/33828234/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_winterWoods">Winter Woods</span><span><a href="https://www.pexels.com/@nui-malama-169330637/">정규송 Nui MALAMA</a> · <a href="https://www.pexels.com/photo/41648127/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_balloonsDawn">Balloons at Dawn</span><span><a href="https://www.pexels.com/@sena-1959966536/">Sena</a> · <a href="https://www.pexels.com/photo/30370450/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_milkyWay">Milky Way</span><span><a href="https://www.pexels.com/@philippe-serrand-337910945/">Philippe Serrand</a> · <a href="https://www.pexels.com/photo/35883061/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_turquoisePools">Turquoise Pools</span><span><a href="https://www.pexels.com/@roman-odintsov/">Roman Odintsov</a> · <a href="https://www.pexels.com/photo/6979906/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_rainOnGlass">Rain on Glass</span><span><a href="https://www.pexels.com/@asphotography/">AS Photography</a> · <a href="https://www.pexels.com/photo/7509355/">Pexels ↗</a></span></li>
+<li><span data-i18n="scene_paintedCanvas">Colour on Canvas</span><span><a href="https://www.pexels.com/@steve/">Steve A Johnson</a> · <a href="https://www.pexels.com/photo/6377923/">Pexels ↗</a></span></li>
+</ul>
+<p data-i18n="illustrationsNote">Attic Window, City Bedroom, Study Hour, Ramen Alley, Neon Terrace and Fireside are illustrations made with love and the help of AI.</p>
+<p><a href="../support/#contact-form" data-i18n="contactSupport">Contact Support</a></p>
 </main>
-<footer>© 2026 bris <a href="../support/index.html">Support</a></footer>
+<footer class="site-footer"><div class="wrap">
+<a href="../" aria-label="bris home" data-i18n-aria="homeLabel"><img src="../assets/bris.svg" alt="bris" width="760" height="250"></a>
+<nav aria-label="Footer" data-i18n-aria="footerLabel"><a href="../about/" data-i18n="about">About</a><a href="../support/" data-i18n="support">Support</a><a href="../privacy/" data-i18n="privacy">Privacy</a></nav>
+<small><span>© 2026 Eduardo Luis de Medeiros.</span> <span data-i18n="trademark">Apple, Apple TV and Apple Music are trademarks of Apple Inc., registered in the U.S. and other countries.</span></small>
+</div></footer>
 </body>
 </html>
