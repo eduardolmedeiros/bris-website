@@ -193,6 +193,9 @@ main .contact-form {--form-surface:var(--form-dark-surface);--form-border:var(--
   .language-switch:after {display:none}
 }
 @media (max-width:700px) {.nav-tools {bottom:calc(100% + 17px)}}
+/* Phones: tighter links keep the menu on one line in all six languages. Privacy is linked in the footer only. */
+@media (max-width:480px) {.nav-links {gap:0} .nav a {padding-inline:5px}}
+@media (max-width:350px) {.nav {font-size:13px} .nav a {padding-inline:3px}}
 
 /* "Coming soon" badge: our own design, not Apple's badge, so no Apple logo. Swap for the official badge and link at launch. */
 .store-badge {display:inline-flex;align-items:center;gap:11px;margin:0;padding:9px 20px 9px 15px;border-radius:14px;background:#0c0716;color:var(--cream);border:1px solid #ffffff38;box-shadow:0 8px 24px #0d061f40;line-height:1.15}
