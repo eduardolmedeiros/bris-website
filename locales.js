@@ -413,7 +413,7 @@ const translations = {
   "footerLabel": "Pied de page",
   "languageLabel": "Choisir la langue",
   "navScenes": "Scènes",
-  "navFeatures": "Fonctionnalités",
+  "navFeatures": "Fonctions",
   "about": "À propos",
   "support": "Assistance",
   "privacy": "Confidentialité",
